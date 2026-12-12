@@ -1,0 +1,17 @@
+{
+    "image1": {
+        "data": "hwQMABoAAAAAAAD//////wAAAAAAAAAAAAAAn+nd3f0AAAAAAAAAAP///5/p3d3+//////8AAADv3tGdmZmZeXd3d6f6AAAA793anpmZmXl3d3in+gAAAO/d7Z6ZmZl5d3d3p/oAAADv3e2emZmZeXd3d6f6AAAA793anpmZmXl3d3in+gAAAO/e0Z2ZmZmZd3d3p/oAAAD///+f6d3d/v//////AAAAAAAAn+nd3f0AAAAAAAAAAAAAAP//////AAAAAAAAAAA=",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Steve"
+    },
+    "image2": {
+        "data": "hwQQABAAAAD//////////w8AAAAAAADwDwAAAAAAAPAPAAAAAAAA8A8AAAAAAADwDwAAAAAAAPAPAAAAAAAA8A8AAAAAAADwDwAAAAAAAPAPAAAAAAAA8A8AAAAAAADwDwAAAAAAAPAPAAAAAAAA8A8AAAAAAADwDwAAAAAAAPD//////////w==",
+        "mimeType": "image/x-mkcd-f4",
+        "displayName": "Cursor"
+    },
+    "*": {
+        "mimeType": "image/x-mkcd-f4",
+        "dataEncoding": "base64",
+        "namespace": "myImages"
+    }
+}

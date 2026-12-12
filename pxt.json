@@ -1,0 +1,57 @@
+{
+    "name": "CraftCode",
+    "description": "Made by Bloralis Studio.\nAll rights go to Mojang Studios.\n\nThis 2D side-scrolling sandbox Minecraft game allows player to navigate a blocky world and mine terrain using a grid-snapped cursor, running it smoothly on a tiny gameheld console, it requires strict optimization due to the console's restrictive storage cap (around 512 KB), few KB of RAM, a weak processor 6400 times slower than a decent computer , and small 160x128 resolution screen.",
+    "dependencies": {
+        "device": "*",
+        "Sprite Grid": "github:microsoft/arcade-grid#v1.3.0",
+        "arcade-mini-menu": "github:riknoll/arcade-mini-menu#v0.1.0",
+        "arcade-text": "github:microsoft/arcade-text#v1.3.0",
+        "settings-blocks": "github:microsoft/pxt-settings-blocks#v1.0.0",
+        "multiplayer": "*",
+        "pxt-sockets": "github:pelikhan/pxt-sockets#v0.0.23"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json",
+        "images.g.jres",
+        "images.g.ts",
+        "tilemap.g.jres",
+        "tilemap.g.ts"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "branch": "master",
+        "tag": "v4.1.17",
+        "commits": "https://github.com/microsoft/pxt-arcade/commits/5329a8b9e6f4350f1e4fc398d55d435732f3c563",
+        "target": "4.1.34",
+        "pxt": "13.1.16",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "tsprj",
+    "palette": [
+        "#000000",
+        "#FFFFFF",
+        "#9d303b",
+        "#d26471",
+        "#e4943a",
+        "#c0c741",
+        "#647d34",
+        "#34859d",
+        "#17434b",
+        "#7ec4c1",
+        "#584563",
+        "#8c8fae",
+        "#3e2137",
+        "#d79b7d",
+        "#9a6348",
+        "#1f0e1c"
+    ],
+    "assetPack": false
+}
